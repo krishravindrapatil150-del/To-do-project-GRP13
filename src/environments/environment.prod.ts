@@ -3,6 +3,6 @@
  */
 export const environment = {
   production: true,
-  apiUrl: '/api',
+  apiUrl: 'https://taskshield-backend.onrender.com/api',
   useMockData: false
 };
